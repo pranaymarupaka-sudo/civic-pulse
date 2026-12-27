@@ -1,0 +1,666 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Aarav Sharma",
+      "email": "citizen@civicpulse.gov",
+      "password": "citizen123",
+      "role": "citizen",
+      "phone": "+91 98765 43210",
+      "ward": "Ward 42 - Indiranagar",
+      "createdAt": "2026-07-10T09:00:00.000Z"
+    },
+    {
+      "id": "user-2",
+      "name": "Priya Nair",
+      "email": "priya@civicpulse.gov",
+      "password": "citizen123",
+      "role": "citizen",
+      "phone": "+91 98111 22334",
+      "ward": "Ward 18 - Koramangala",
+      "createdAt": "2026-08-05T10:30:00.000Z"
+    },
+    {
+      "id": "user-admin",
+      "name": "Meera Krishnan",
+      "email": "admin@civicpulse.gov",
+      "password": "admin123",
+      "role": "admin",
+      "phone": "+91 98000 11223",
+      "ward": "City Operations HQ",
+      "createdAt": "2026-01-15T08:00:00.000Z"
+    },
+    {
+      "id": "user-off-1",
+      "name": "Rajesh Kumar",
+      "email": "officer@civicpulse.gov",
+      "password": "officer123",
+      "role": "officer",
+      "officerId": "off-1",
+      "phone": "+91 99001 44556",
+      "ward": "East Zone",
+      "createdAt": "2026-02-01T08:30:00.000Z"
+    },
+    {
+      "id": "user-off-2",
+      "name": "Anita Desai",
+      "email": "anita.officer@civicpulse.gov",
+      "password": "officer123",
+      "role": "officer",
+      "officerId": "off-2",
+      "phone": "+91 99002 55667",
+      "ward": "South Zone",
+      "createdAt": "2026-02-12T08:30:00.000Z"
+    },
+    {
+      "id": "user-off-3",
+      "name": "Vikram Singh",
+      "email": "vikram.officer@civicpulse.gov",
+      "password": "officer123",
+      "role": "officer",
+      "officerId": "off-3",
+      "phone": "+91 99003 66778",
+      "ward": "Central Zone",
+      "createdAt": "2026-03-04T08:30:00.000Z"
+    },
+    {
+      "id": "user-1798367936441",
+      "name": "Pranay marupaka",
+      "email": "pranaymarupaka441@gmail.com",
+      "password": "Pranay0431@",
+      "role": "citizen",
+      "phone": "8179782843",
+      "ward": "ward-42,indiranagar",
+      "createdAt": "2026-12-27T10:38:56.441Z"
+    }
+  ],
+  "officers": [
+    {
+      "id": "off-1",
+      "userId": "user-off-1",
+      "name": "Rajesh Kumar",
+      "email": "officer@civicpulse.gov",
+      "phone": "+91 99001 44556",
+      "zone": "East Zone",
+      "specialization": "Roads & Streetlights"
+    },
+    {
+      "id": "off-2",
+      "userId": "user-off-2",
+      "name": "Anita Desai",
+      "email": "anita.officer@civicpulse.gov",
+      "phone": "+91 99002 55667",
+      "zone": "South Zone",
+      "specialization": "Water & Drainage"
+    },
+    {
+      "id": "off-3",
+      "userId": "user-off-3",
+      "name": "Vikram Singh",
+      "email": "vikram.officer@civicpulse.gov",
+      "phone": "+91 99003 66778",
+      "zone": "Central Zone",
+      "specialization": "Sanitation & Public Works"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "1021",
+      "title": "Deep pothole near 100 Feet Road signal",
+      "description": "A large pothole has opened right before the pedestrian crossing on 100 Feet Road, causing two-wheelers to swerve dangerously during evening traffic.",
+      "category": "Road Damage",
+      "priority": "Critical",
+      "status": "In Progress",
+      "address": "100 Feet Road, Indiranagar, Bengaluru",
+      "latitude": 12.9784,
+      "longitude": 77.6408,
+      "imageUrl": "",
+      "citizenId": "user-1",
+      "citizenName": "Aarav Sharma",
+      "assignedOfficerId": "off-1",
+      "upvotes": 42,
+      "upvotedBy": [
+        "user-1",
+        "user-2"
+      ],
+      "resolutionNotes": "Asphalt patch crew dispatched. Barricades placed around the hazard zone.",
+      "createdAt": "2026-12-18T09:15:00.000Z",
+      "updatedAt": "2026-12-22T14:20:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Aarav Sharma",
+          "status": "Reported",
+          "by": "Aarav Sharma",
+          "at": "2026-12-18T09:15:00.000Z"
+        },
+        {
+          "action": "Priority set to Critical and assigned to Rajesh Kumar",
+          "status": "In Progress",
+          "by": "Meera Krishnan",
+          "at": "2026-12-20T11:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1022",
+      "title": "Uncollected garbage pile outside Metro Gate 2",
+      "description": "Commercial waste bags have accumulated for three consecutive days near the metro exit, creating foul odor and blocking the sidewalk for commuters.",
+      "category": "Garbage",
+      "priority": "High",
+      "status": "Reported",
+      "address": "CMH Road Metro Station Gate 2, Bengaluru",
+      "latitude": 12.9786,
+      "longitude": 77.6387,
+      "imageUrl": "",
+      "citizenId": "user-1",
+      "citizenName": "Aarav Sharma",
+      "assignedOfficerId": "",
+      "upvotes": 29,
+      "upvotedBy": [
+        "user-2"
+      ],
+      "resolutionNotes": "",
+      "createdAt": "2026-12-23T07:45:00.000Z",
+      "updatedAt": "2026-12-23T07:45:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Aarav Sharma",
+          "status": "Reported",
+          "by": "Aarav Sharma",
+          "at": "2026-12-23T07:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1023",
+      "title": "Continuous water main leakage flooding lane",
+      "description": "Clean drinking water has been leaking from an underground valve joint since early morning, pooling across the entire residential cross road.",
+      "category": "Water Leakage",
+      "priority": "Critical",
+      "status": "In Progress",
+      "address": "12th Main, Koramangala 4th Block, Bengaluru",
+      "latitude": 12.9352,
+      "longitude": 77.6245,
+      "imageUrl": "",
+      "citizenId": "user-2",
+      "citizenName": "Priya Nair",
+      "assignedOfficerId": "off-2",
+      "upvotes": 54,
+      "upvotedBy": [
+        "user-1",
+        "user-2"
+      ],
+      "resolutionNotes": "Water supply temporarily isolated. Replacement gasket being fitted by valve team.",
+      "createdAt": "2026-12-19T06:30:00.000Z",
+      "updatedAt": "2026-12-24T10:00:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Priya Nair",
+          "status": "Reported",
+          "by": "Priya Nair",
+          "at": "2026-12-19T06:30:00.000Z"
+        },
+        {
+          "action": "Assigned to Anita Desai",
+          "status": "In Progress",
+          "by": "Meera Krishnan",
+          "at": "2026-12-20T09:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1024",
+      "title": "Four consecutive streetlights non-functional",
+      "description": "The entire stretch along the park boundary is completely dark after 6:30 PM due to faulty LED poles, creating safety concerns for pedestrians.",
+      "category": "Streetlight",
+      "priority": "High",
+      "status": "Resolved",
+      "address": "8th Cross, Jayanagar 3rd Block, Bengaluru",
+      "latitude": 12.9299,
+      "longitude": 77.5838,
+      "imageUrl": "",
+      "citizenId": "user-1",
+      "citizenName": "Aarav Sharma",
+      "assignedOfficerId": "off-1",
+      "upvotes": 37,
+      "upvotedBy": [
+        "user-1"
+      ],
+      "resolutionNotes": "Replaced underground feeder cable fuse and installed two new LED luminaires. Verified operational at 7 PM.",
+      "createdAt": "2026-11-12T18:20:00.000Z",
+      "updatedAt": "2026-11-18T19:45:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Aarav Sharma",
+          "status": "Reported",
+          "by": "Aarav Sharma",
+          "at": "2026-11-12T18:20:00.000Z"
+        },
+        {
+          "action": "Assigned to Rajesh Kumar",
+          "status": "In Progress",
+          "by": "Meera Krishnan",
+          "at": "2026-11-13T09:00:00.000Z"
+        },
+        {
+          "action": "Marked as Resolved by Rajesh Kumar",
+          "status": "Resolved",
+          "by": "Rajesh Kumar",
+          "at": "2026-11-18T19:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1025",
+      "title": "Blocked storm water drain causing waterlogging",
+      "description": "Plastic debris and silt have completely choked the corner storm drain grate. Even light rainfall leads to ankle-deep waterlogging.",
+      "category": "Drainage",
+      "priority": "High",
+      "status": "In Progress",
+      "address": "MG Road Junction near Anil Kumble Circle, Bengaluru",
+      "latitude": 12.9756,
+      "longitude": 77.6066,
+      "imageUrl": "",
+      "citizenId": "user-2",
+      "citizenName": "Priya Nair",
+      "assignedOfficerId": "off-2",
+      "upvotes": 31,
+      "upvotedBy": [],
+      "resolutionNotes": "Jetting machine scheduled for desilting on Tuesday morning.",
+      "createdAt": "2026-11-28T11:10:00.000Z",
+      "updatedAt": "2026-12-03T13:30:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Priya Nair",
+          "status": "Reported",
+          "by": "Priya Nair",
+          "at": "2026-11-28T11:10:00.000Z"
+        },
+        {
+          "action": "Assigned to Anita Desai",
+          "status": "In Progress",
+          "by": "Meera Krishnan",
+          "at": "2026-12-03T13:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1026",
+      "title": "Damaged footpath slabs outside school gate",
+      "description": "Several concrete footpath tiles are broken and protruding near the primary school entrance, risking trips and falls for children.",
+      "category": "Road Damage",
+      "priority": "Medium",
+      "status": "Resolved",
+      "address": "2nd Main, Malleswaram, Bengaluru",
+      "latitude": 13.0031,
+      "longitude": 77.5643,
+      "imageUrl": "",
+      "citizenId": "user-1",
+      "citizenName": "Aarav Sharma",
+      "assignedOfficerId": "off-3",
+      "upvotes": 19,
+      "upvotedBy": [],
+      "resolutionNotes": "Replaced 14 broken interlocking concrete slabs and leveled the walkway.",
+      "createdAt": "2026-10-14T08:40:00.000Z",
+      "updatedAt": "2026-10-21T16:15:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Aarav Sharma",
+          "status": "Reported",
+          "by": "Aarav Sharma",
+          "at": "2026-10-14T08:40:00.000Z"
+        },
+        {
+          "action": "Marked as Resolved by Vikram Singh",
+          "status": "Resolved",
+          "by": "Vikram Singh",
+          "at": "2026-10-21T16:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1027",
+      "title": "Overflowing community bin near bus stop",
+      "description": "The green recycling bin beside the bus shelter has a broken lid and is overflowing into the bus bay every evening.",
+      "category": "Garbage",
+      "priority": "Medium",
+      "status": "Resolved",
+      "address": "Ulsoor Lake Bus Stop, Bengaluru",
+      "latitude": 12.9817,
+      "longitude": 77.6285,
+      "imageUrl": "",
+      "citizenId": "user-2",
+      "citizenName": "Priya Nair",
+      "assignedOfficerId": "off-3",
+      "upvotes": 15,
+      "upvotedBy": [
+        "user-2"
+      ],
+      "resolutionNotes": "Cleared accumulated waste and installed a new sealed dual-compartment bin.",
+      "createdAt": "2026-10-05T15:00:00.000Z",
+      "updatedAt": "2026-10-09T11:30:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Priya Nair",
+          "status": "Reported",
+          "by": "Priya Nair",
+          "at": "2026-10-05T15:00:00.000Z"
+        },
+        {
+          "action": "Marked as Resolved by Vikram Singh",
+          "status": "Resolved",
+          "by": "Vikram Singh",
+          "at": "2026-10-09T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1028",
+      "title": "Flickering streetlight at park corner",
+      "description": "Single LED pole near the jogging track entrance keeps flickering rapidly throughout the night.",
+      "category": "Streetlight",
+      "priority": "Low",
+      "status": "Reported",
+      "address": "Cubbon Park East Gate, Bengaluru",
+      "latitude": 12.9763,
+      "longitude": 77.5929,
+      "imageUrl": "",
+      "citizenId": "user-1",
+      "citizenName": "Aarav Sharma",
+      "assignedOfficerId": "",
+      "upvotes": 8,
+      "upvotedBy": [],
+      "resolutionNotes": "",
+      "createdAt": "2026-12-25T19:10:00.000Z",
+      "updatedAt": "2026-12-25T19:10:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Aarav Sharma",
+          "status": "Reported",
+          "by": "Aarav Sharma",
+          "at": "2026-12-25T19:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1029",
+      "title": "Missing manhole cover on service lane",
+      "description": "Cast iron manhole cover is missing on the poorly lit service road behind the shopping complex, posing an immediate accident hazard.",
+      "category": "Drainage",
+      "priority": "Critical",
+      "status": "Resolved",
+      "address": "HSR Layout Sector 2, 27th Main, Bengaluru",
+      "latitude": 12.9121,
+      "longitude": 77.6446,
+      "imageUrl": "",
+      "citizenId": "user-2",
+      "citizenName": "Priya Nair",
+      "assignedOfficerId": "off-2",
+      "upvotes": 61,
+      "upvotedBy": [
+        "user-1",
+        "user-2"
+      ],
+      "resolutionNotes": "Installed heavy-duty RCC manhole cover with reflective warning tape.",
+      "createdAt": "2026-09-18T12:00:00.000Z",
+      "updatedAt": "2026-09-20T17:00:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Priya Nair",
+          "status": "Reported",
+          "by": "Priya Nair",
+          "at": "2026-09-18T12:00:00.000Z"
+        },
+        {
+          "action": "Marked as Resolved by Anita Desai",
+          "status": "Resolved",
+          "by": "Anita Desai",
+          "at": "2026-09-20T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1030",
+      "title": "Low water pressure and muddy supply",
+      "description": "For the past two days, overhead tank supply in the street has noticeably muddy water with very weak pressure during morning hours.",
+      "category": "Water Leakage",
+      "priority": "High",
+      "status": "Reported",
+      "address": "5th Block, Rajajinagar, Bengaluru",
+      "latitude": 12.9896,
+      "longitude": 77.5554,
+      "imageUrl": "",
+      "citizenId": "user-1",
+      "citizenName": "Aarav Sharma",
+      "assignedOfficerId": "",
+      "upvotes": 22,
+      "upvotedBy": [],
+      "resolutionNotes": "",
+      "createdAt": "2026-12-26T08:20:00.000Z",
+      "updatedAt": "2026-12-26T08:20:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Aarav Sharma",
+          "status": "Reported",
+          "by": "Aarav Sharma",
+          "at": "2026-12-26T08:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1031",
+      "title": "Broken park bench and loose railings",
+      "description": "Two wooden benches along the central lawn have splintered slats and the entry gate railing hinge is detached.",
+      "category": "Other",
+      "priority": "Low",
+      "status": "Resolved",
+      "address": "Brigade Road Mini Park, Bengaluru",
+      "latitude": 12.9716,
+      "longitude": 77.607,
+      "imageUrl": "",
+      "citizenId": "user-2",
+      "citizenName": "Priya Nair",
+      "assignedOfficerId": "off-3",
+      "upvotes": 11,
+      "upvotedBy": [],
+      "resolutionNotes": "Repaired bench planks and welded entry railing hinge back in place.",
+      "createdAt": "2026-08-22T10:00:00.000Z",
+      "updatedAt": "2026-08-30T15:00:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Priya Nair",
+          "status": "Reported",
+          "by": "Priya Nair",
+          "at": "2026-08-22T10:00:00.000Z"
+        },
+        {
+          "action": "Marked as Resolved by Vikram Singh",
+          "status": "Resolved",
+          "by": "Vikram Singh",
+          "at": "2026-08-30T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1032",
+      "title": "Illegal construction debris blocking turn",
+      "description": "Truckloads of concrete rubble have been dumped along the corner turn, narrowing the road to a single lane.",
+      "category": "Other",
+      "priority": "Medium",
+      "status": "Reported",
+      "address": "Richmond Circle, Shanthala Nagar, Bengaluru",
+      "latitude": 12.9669,
+      "longitude": 77.6012,
+      "imageUrl": "",
+      "citizenId": "user-2",
+      "citizenName": "Priya Nair",
+      "assignedOfficerId": "off-1",
+      "upvotes": 18,
+      "upvotedBy": [],
+      "resolutionNotes": "",
+      "createdAt": "2026-12-21T14:35:00.000Z",
+      "updatedAt": "2026-12-21T14:35:00.000Z",
+      "history": [
+        {
+          "action": "Complaint submitted by Priya Nair",
+          "status": "Reported",
+          "by": "Priya Nair",
+          "at": "2026-12-21T14:35:00.000Z"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt-1",
+      "complaintId": "1021",
+      "parentId": null,
+      "userId": "user-2",
+      "userName": "Priya Nair",
+      "userRole": "citizen",
+      "text": "I nearly lost balance here yesterday evening. Really needs urgent patching before weekend traffic.",
+      "createdAt": "2026-12-19T10:20:00.000Z"
+    },
+    {
+      "id": "cmt-2",
+      "complaintId": "1021",
+      "parentId": "cmt-1",
+      "userId": "user-off-1",
+      "userName": "Rajesh Kumar",
+      "userRole": "officer",
+      "text": "Temporary reflective barricades have been placed. Permanent hot-mix asphalt repair starts tomorrow morning.",
+      "createdAt": "2026-12-20T12:05:00.000Z"
+    },
+    {
+      "id": "cmt-3",
+      "complaintId": "1021",
+      "parentId": "cmt-2",
+      "userId": "user-1",
+      "userName": "Aarav Sharma",
+      "userRole": "citizen",
+      "text": "Thank you for the quick response and putting up the warning cones!",
+      "createdAt": "2026-12-20T14:30:00.000Z"
+    },
+    {
+      "id": "cmt-4",
+      "complaintId": "1024",
+      "parentId": null,
+      "userId": "user-1",
+      "userName": "Aarav Sharma",
+      "userRole": "citizen",
+      "text": "Walked past the park tonight — all lights are bright and working great now!",
+      "createdAt": "2026-11-19T06:45:00.000Z"
+    },
+    {
+      "id": "cmt-5",
+      "complaintId": "1023",
+      "parentId": null,
+      "userId": "user-off-2",
+      "userName": "Anita Desai",
+      "userRole": "officer",
+      "text": "Valve isolation is done. We expect full restoration by 5 PM today.",
+      "createdAt": "2026-12-24T10:10:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-1",
+      "role": "citizen",
+      "type": "status_change",
+      "title": "Complaint #1021 is now In Progress",
+      "message": "Your report 'Deep pothole near 100 Feet Road signal' has been assigned to Field Officer Rajesh Kumar.",
+      "complaintId": "1021",
+      "read": false,
+      "createdAt": "2026-12-20T11:05:00.000Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-1",
+      "role": "citizen",
+      "type": "comment",
+      "title": "New reply on complaint #1021",
+      "message": "Rajesh Kumar replied to a comment on 'Deep pothole near 100 Feet Road signal'.",
+      "complaintId": "1021",
+      "read": false,
+      "createdAt": "2026-12-20T12:06:00.000Z"
+    },
+    {
+      "id": "notif-3",
+      "userId": "user-1",
+      "role": "citizen",
+      "type": "resolved",
+      "title": "Complaint #1024 Resolved",
+      "message": "'Four consecutive streetlights non-functional' has been marked as Resolved.",
+      "complaintId": "1024",
+      "read": true,
+      "createdAt": "2026-11-18T19:46:00.000Z"
+    },
+    {
+      "id": "notif-4",
+      "userId": "user-admin",
+      "role": "admin",
+      "type": "status_change",
+      "title": "New critical water leakage reported",
+      "message": "Priya Nair submitted complaint #1023 marked Critical in Koramangala.",
+      "complaintId": "1023",
+      "read": false,
+      "createdAt": "2026-12-19T06:35:00.000Z"
+    },
+    {
+      "id": "notif-5",
+      "userId": "user-off-1",
+      "role": "officer",
+      "type": "assignment",
+      "title": "Assigned: Complaint #1021",
+      "message": "You have been assigned to resolve 'Deep pothole near 100 Feet Road signal'.",
+      "complaintId": "1021",
+      "read": false,
+      "createdAt": "2026-12-20T11:02:00.000Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "id": "bmk-1",
+      "userId": "user-1",
+      "complaintId": "1021",
+      "createdAt": "2026-12-19T08:00:00.000Z"
+    },
+    {
+      "id": "bmk-2",
+      "userId": "user-1",
+      "complaintId": "1023",
+      "createdAt": "2026-12-20T09:00:00.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "act-1",
+      "userId": "user-1",
+      "action": "Submitted complaint #1030 — Low water pressure and muddy supply",
+      "complaintId": "1030",
+      "createdAt": "2026-12-26T08:20:00.000Z"
+    },
+    {
+      "id": "act-2",
+      "userId": "user-1",
+      "action": "Submitted complaint #1028 — Flickering streetlight at park corner",
+      "complaintId": "1028",
+      "createdAt": "2026-12-25T19:10:00.000Z"
+    },
+    {
+      "id": "act-3",
+      "userId": "user-off-2",
+      "action": "Updated resolution notes on complaint #1023",
+      "complaintId": "1023",
+      "createdAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "id": "act-4",
+      "userId": "user-admin",
+      "action": "Assigned Rajesh Kumar to complaint #1021",
+      "complaintId": "1021",
+      "createdAt": "2026-12-20T11:00:00.000Z"
+    }
+  ]
+}
